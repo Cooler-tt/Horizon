@@ -1,376 +1,386 @@
 # Horizon 每日速递 - 2026-12-01
 
-> 从 116 条内容中筛选出 15 条重要资讯。
+> 从 117 条内容中筛选出 15 条重要资讯。
 
 ---
 
 **AI 应用与 Agent**
-1. [Antigravity 配额撤回](#item-ai-apps-1) ⭐️ 6.0/10
-2. [周进度条对照 Claude 配额](#item-ai-apps-2) ⭐️ 5.0/10
-3. [Canva 双模型接入 MCP](#item-ai-apps-3) ⭐️ 5.0/10
-4. [Meshy 桌面端生成可动 3D 模型](#item-ai-apps-4) ⭐️ 5.0/10
+1. [Mistral 开源多模态嵌入模型](#item-ai-apps-1) ⭐️ 8.0/10
+2. [DoorDash 搜索成本降 98%](#item-ai-apps-2) ⭐️ 8.0/10
 
 **科技新闻**
-1. [CIRG 发布对 Anthropic 格密码研究结果的初步评估](#item-tech-news-1) ⭐️ 8.0/10
-2. [Roc 发布 0.1.0，历时八年开发](#item-tech-news-2) ⭐️ 8.0/10
-3. [Linux 内核隐藏的 TCP 限流源于 cgroup 内存回收](#item-tech-news-3) ⭐️ 8.0/10
-4. [阿斯麦与台积电拟将 EUV 光掩模扩至 6×12 英寸](#item-tech-news-4) ⭐️ 8.0/10
-5. [Nvdriver：洁净室开源 Rust Nvidia 内核驱动](#item-tech-news-5) ⭐️ 7.0/10
-6. [Dario Amodei 发文讨论前沿 AI 发展节奏](#item-tech-news-6) ⭐️ 7.0/10
-7. [微步在线永久下架 CyberStrikeAI](#item-tech-news-7) ⭐️ 7.0/10
-8. [Anthropic 限制新前沿模型 14 天内用于后续研发，推迟下一代预训练](#item-tech-news-8) ⭐️ 7.0/10
-9. [中国管制部分先进腿式机器人出口](#item-tech-news-9) ⭐️ 7.0/10
-10. [苹果签约多家新闻机构，Siri AI 可引用报道回答时事](#item-tech-news-10) ⭐️ 7.0/10
-11. [Anthropic 格密码论文称新算法不构成实际威胁](#item-tech-news-11) ⭐️ 7.0/10
+1. [C++ 需要迎头赶上：工具链与依赖管理落后](#item-tech-news-1) ⭐️ 8.0/10
+2. [“银河级”准多项式量子格算法论文](#item-tech-news-2) ⭐️ 8.0/10
+3. [RSA 与椭圆曲线密码面临新的理论挑战](#item-tech-news-3) ⭐️ 8.0/10
+4. [Nscale 与腾讯、字节跳动签约 30 亿美元算力租约](#item-tech-news-4) ⭐️ 8.0/10
+5. [英伟达公布太空计算平台，与 SpaceX 共设计 Kyber Galaxy](#item-tech-news-5) ⭐️ 8.0/10
+6. [假冒 Meta Ads Manager 应用通过 App Store 审核并登上苹果广告位](#item-tech-news-6) ⭐️ 7.0/10
+7. [CIRG 评估 Anthropic 格密码发现：理论攻击无现实影响](#item-tech-news-7) ⭐️ 7.0/10
+8. [USB2Shell：插入特制 USB 设备即可获取 Linux root](#item-tech-news-8) ⭐️ 7.0/10
+9. [Hetzner 推出欧盟区模型推理 API](#item-tech-news-9) ⭐️ 7.0/10
+10. [Squashfs 维护者抱怨 AI 补丁与评审](#item-tech-news-10) ⭐️ 7.0/10
+11. [博客观点：写论文不再是有力的能力信号](#item-tech-news-11) ⭐️ 7.0/10
+12. [Cloudflare Clairic System One 抽取模型开放权重](#item-tech-news-12) ⭐️ 7.0/10
+13. [Linux 5.15 与 5.10 系列发布最终稳定版并结束支持](#item-tech-news-13) ⭐️ 7.0/10
 
 ---
 
 ## AI 应用与 Agent
 
 <a id="item-ai-apps-1"></a>
-### [Antigravity 配额撤回](https://github.com/google-antigravity/antigravity-cli/issues/1890) ⭐️ 6.0/10
+### [Mistral 开源多模态嵌入模型](https://www.marktechpost.com/2026/12/01/mistral-ai-releases-mistral-multimodal-embed-clipstral/) ⭐️ 8.0/10
 
-谷歌已撤回 Antigravity CLI 的一项配额改动：从 1.5.17 版起，用 \`agy acp --agent\` 运行自定义智能体时，每个 token 消耗的 Gemini 周配额和 5 小时配额是 1.5.16 版的 4 倍；默认智能体不受影响，版本说明也未提到这一变化。项目协作者 yaoshengzhe 在 GitHub 上说，该改动原本用于打击滥用，内部数据分析显示它对用户能完成的工作影响有限，但团队认为“数据分析不能替代用户反馈”，因此撤回并另寻遏制滥用的办法。用户不需要更新，也不用为这次回滚改配置或回退版本。
+Mistral AI 于 11 月 30 日发布 Mistral Multimodal Embed（代号 Clipstral），一个 1.24B 参数的开源嵌入模型：视觉塔 409M、视频编码器 50M、文本塔 783M，文本、图像、视频三种输入映射到同一个 1,024 维 L2 归一化向量空间，权重以 Apache 2.0 在 HuggingFace 提供，并附带推理代码与技术报告，可直接下载，无需等待名单。官方称在 4B 参数以下的开源多模态模型中，它的图像检索（6 个基准平均 R@1 80.2，Qwen3-VL-Embedding-2B 为 77.5）与视频检索（64.0 对 61.9）均为第一，但这些分数是在 Mistral 自己的统一评测协议下自报的，且 8B 的 Qwen3-VL-Embedding-8B 检索仍更高（图像 82.7、视频 66.2）。Mistral 文档把模型标为正式可用（v1.0），但未公布 API 价格、模型 ID 与最低显存，官方口径的部署目标是单张 H100 或 H200。
 
-telegram · zaihuapd · 11月30日 16:45
+rss · MarkTechPost · 12月1日 16:09
 
-**「怎么处理」** 先确认你的用法是否走 \`agy acp --agent\`：只有自定义智能体会受影响，默认智能体不用管。受影响的话保持当前安装即可，不需要为了这次配额变化升级或降级版本，也不需要改配置。
+**「怎么用」** 从 HuggingFace 拉取 mistralai/Mistral-Multimodal-Embed，用 transformers 4.57–5.23 加载并加 trust\_remote\_code=True，然后分别调 get\_text\_features、get\_image\_features、get\_video\_features 取向量；输出已 L2 归一化，点积即余弦相似度，检索、去重、零样本分类都退化成一次最近邻查询，代码量基本就是加载模型加三次调用。默认预处理把图片长边缩到 448 px 并保持宽高比，视频取 16 帧、每帧 224 px。官方只在 CPU float32 和 NVIDIA GPU bfloat16 上测过，GPU 侧口径是单卡 H100/H200，最低显存没写；想按自己领域微调走 Mistral Forge，Hub 上已有 10 个社区量化版本可以先拿来试。
 
-**「成本与上限」** 按照在 GitHub issue 中提交该问题的用户实测，使用默认智能体时，每消耗 1 个「周配额百分点」，约等于 6.00 美元的 API 等价用量；而 1.5.17 版的自定义智能体在同样 token 量下只对应 1.50 美元，两者相差 4.00 倍，并且周配额与 5 小时配额这两个窗口都适用；这是第三方测量，并非官方定价。默认智能体的配额比例不受该改动影响，撤回后自定义智能体恢复为 1.5.16 的计费比例，用户无需更新，也无需回滚。谷歌未说明用什么方案替代原有的滥用防控；后续是否以其他形式恢复倍率，目前没有信息。
+**「成本与上限」** 权重按 Apache 2.0 免费下载，Mistral 的文档把它标为 1.0 版正式可用，但既没有公布 API 价格和 API model ID，也没有给最低显存要求。部署成本的主要来源是单张 NVIDIA H100 或 H200（bfloat16），官方也称在 CPU 上用 float32 测过；由于没有发布显存占用数据，小团队自建前只能先实测。默认预处理固定为图像长边 448 px、视频 16 帧 224 px，官方未公布批量或并发上限；已知的失败模式是细粒度分类：V\* 上仅 40.3%，随机基线 36.0%、人类 98.6%，因此不适合需要辨认细节的场景。
 
-**「实际反馈」** 目前只有项目协作者在 issue 里的说明，没有第三方实测或用户评论；团队称内部数据分析显示 4 倍配额对用户实际能完成的工作影响有限，但同时承认数据不能替代用户反馈。
-
-**「关注点」** 这次没有新模型或新能力，只是把 1.5.17 中未写进版本说明的 4 倍配额改动撤回；用自定义智能体的人现在不需要做版本操作。
+**「为什么现在看」** 新意不在方法而在打包：过去做图文加视频检索通常要拼一个 CLIP 类模型再加一个视频编码器，现在一份 Apache 2.0 权重、一个 1,024 维空间就覆盖，且不需要申请或排队。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://github.com/google-antigravity/antigravity-cli/issues/1890">[Bug]: agy acp --agent consumes 4x Gemini...</a></li>
-<li><a href="https://aiweekly.co/alerts/google-antigravity-clis-4x-custom-agent-quota-is-intentional">Google: Antigravity CLI&#x27;s 4x custom-agent quota is ...</a></li>
-<li><a href="https://dev.to/frankchu/4x-quota-for-custom-agents-google-calls-it-intentional-3804">4x quota for custom agents: Google calls it intentional</a></li>
+<li><a href="https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B">mistralai/ Mistral - Multimodal - Embed -1B · Hugging Face</a></li>
 
 </ul>
 </details>
 
-**标签**: `#成本优化`, `#工具实测`, `#模型发布`
+**标签**: `#模型发布`, `#开源项目`, `#能力边界`, `#工作流`
 
 ---
 
 <a id="item-ai-apps-2"></a>
-### [周进度条对照 Claude 配额](https://simonwillison.net/2026/Nov/30/week-progress/) ⭐️ 5.0/10
+### [DoorDash 搜索成本降 98%](https://www.marktechpost.com/2026/11/30/doordash-decoupled-search-grounding-mcp-gateway/) ⭐️ 8.0/10
 
-Simon Willison 发布了一个网页小工具 Week Progress（tools.simonwillison.net/week-progress），把「本周已过去多少百分比」画成一条进度条，用来和 Claude Code 里显示的订阅配额百分比对照。背景是他的 Anthropic 订阅额度每周三上午 11 点重置，而 Claude Code 只报百分比、不报剩余量：他写这篇时是周一 14:30、额度已用 72%。页面截图显示周进度 73.52%、剩余 1 天 20 小时 29 分，周期为 11 月 25 日（周三）11:00 到 12 月 2 日（周三）11:00。这只是一个纯展示页面，不读取也不校验你的实际用量，任何有订阅的人打开链接就能用。
+DoorDash 公开了 Decoupled Search Grounding（DSG）：把网页搜索从模型厂商的 API 中拆出来，放到一个兼容 MCP 的共享网关后面；网关后端可以接入 Serper、Bright Data、Firecrawl、Exa、Tavily 五家搜索服务，原生搜索也能注册成其中一个 provider。在生产环境的购物意图识别任务中（7,988 条零售 query，用 Gemini Flash 推理），DSG+Serper 准确率为 93.90%，原生 Google 搜索 grounding 为 93.40%，搜索成本从 7.90 美元/千次降到 0.110 美元/千次。这套系统没有开源，只运行在 DoorDash 内部的 GenAI 平台上；在 HotpotQA、SimpleQA、FreshQA 公开基准上，DSG 各配置准确率为 83%–86%，低于原生搜索的 87.7%。
 
-rss · Simon Willison · 11月30日 19:57
+rss · MarkTechPost · 12月1日 07:23
 
-**「怎么上手」** 直接打开 tools.simonwillison.net/week-progress，页面上四条信息（剩余时间、已过时间、周期起点、周期终点）加上一条渐变进度条，然后把进度条百分比和 Claude Code 里显示的额度百分比放在一起看。文章没有给出源码、参数或配置项，从截图看周期是按作者自己的「周三 11:00 重置」固定计算的，页面上看不到改成其他重置时间的入口，所以对你的实际价值主要是这套对照方法本身。
+**「怎么用」** 这套系统不能直接安装，能借鉴的是它的结构：在 agent 侧只暴露一个 MCP tool，网关内部按 7 步处理——查询归一化、精确缓存、语义缓存（按 embedding 相似度匹配）、provider 回退链、把结果映射到统一的 title/URL/snippet schema、按 provider 分作用域写入双层缓存并分别设置 TTL、返回结构化 tool response。新搜索厂商通过 YAML 适配器接入，不需要改应用代码；想先压成本可以直接接 Serper，在公开基准上，它把每千次查询的成本压到 0.70 美元以下。
 
-**「成本与天花板」** 这个工具本身是一个公开网页，免费打开，不需要安装，也不需要 API key。成本完全来自 Claude 订阅本身的额度消耗，而这个工具本身并不产生任何费用。它真正要解决的问题在于额度信息很不透明：Claude Code 只显示已用百分比，不告诉你还剩多少 token，也不明确标出重置时刻。作者说自己的 Anthropic 订阅每周三上午 11 点重置，写稿时是周一下午 2:30，已用掉 72% 的额度，对照页面显示的一周已过 73.52%，两者大致齐平。第三方报道提到，Anthropic 在 2025 年 7 月曾未告知用户就收紧 Claude Code 的使用限制，包括部分 Max 订阅用户；额度消耗取决于对话长度与复杂度、使用的功能、所选模型以及 effort 等级。因此，拿“周进度百分比”对照“额度百分比”只能算粗略参照，不能用来预判某一天的重任务会不会提前触发限额。
+**「成本与上限」** 这里的成本只统计搜索 provider 的费用，不包含模型推理费用；在生产环境的两组数据上（N=7,988 和 N=2,335），成本都降低了约 98.6%，长尾集合为 87.79% vs 87.62%、0.146 vs 10.37 美元/千次。另一个降低成本的途径是缓存：共享缓存预热后，命中率从 6.2% 升到 99.4%，平均延迟从 4,570 ms 降到 1,465 ms，搜索成本从 0.7385 美元/千次降到 0.0045 美元/千次。检索深度也有边际收益递减：在 SimpleQA 上，结果条数从 2 条增加到 6 条时，准确率从 78.7% 升到 84.9%；再增加到 10 条时，只提高 0.6 个百分点，达到 85.5%。
 
-**「真实反馈」** 目前只有作者本人的使用场景（对照自己的 Anthropic 订阅额度），没有任何第三方实测或评论，也没有数据说明这种时间对照是否能帮他省下额度。
+**「为什么现在」** 这不是新模型能力，而是把搜索从模型 API 中拆出来的工程分层；只有当多个模型或多个 agent 共用搜索，并且按 query 计费时，这种解耦才有明显收益，如果只用一家模型自带搜索，提升有限。
 
-**「为什么现在看」** 这不是新能力，只是把「时间过了多少」和「配额用了多少」两个百分比并排摆出来；值得注意的点在于，按百分比计费的订阅（Claude Code 这类）天然缺少时间基准，用户得自己补上这一层。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://www.itechguides.com/anthropic-tightens-usage-limits-for-claude-code-without-telling-users/">Anthropic tightens usage limits for Claude Code without telling users</a></li>
-<li><a href="https://team-brain.com/blog/what-to-do-when-you-hit-claude-usage-limits">What to do when you hit your Claude usage limit · Team Brain</a></li>
-
-</ul>
-</details>
-
-**标签**: `#工具实测`, `#工作流`, `#成本优化`
-
----
-
-<a id="item-ai-apps-3"></a>
-### [Canva 双模型接入 MCP](https://latent.space/p/canva/) ⭐️ 5.0/10
-
-Canva 已发布两个图像相关模型：Craft 负责图像生成与编辑，从零训练，通过 Canva AI 的 Dream Lab 全球可用；Brush 负责设计中的文字、版式与元素编辑，基于未披露的开源权重模型，目前在 Canva AI 的 Pro 档提供，官方称将扩大范围。Canva 同时把 MCP 转为正式可用，并称通过 MCP/API 可调用的功能与面向用户的产品一致；视频生成则通过 MCP 接入字节跳动 Seedance 2.5，而不是自研视频模型。DesignArena 给 Craft 标出的成本是每图 3 美分，低于 OpenAI 领先图像模型的 0.053 美元/图，但 Craft 的排名已从发布时的第 4 降至第 12。
-
-rss · Latent Space · 11月30日 15:00
-
-**「怎么用」** 在 Canva AI 中打开 Dream Lab 即可用 Craft 生成图像；要用 Brush 做文字、版式与元素编辑，需要 Canva Pro 订阅。开发者侧可通过 Canva MCP 或预览版 Image generation API 接入，官方称能力与产品端一致；文中没有给出鉴权、配额和调用示例，接入前需自行确认。
-
-**「成本与限制」** DesignArena 标注 Craft 为 3 美分/图，低于 OpenAI 领先图像模型的 0.053 美元/图和 Microsoft MAI-Image-2.7 的 0.035 美元/图；Brush 目前包含在 Canva Pro 档。Canva 未披露 MCP/API 的速率限制、免费额度或并发上限。
-
-**「真实反馈」** 没有可用的社区评论；本文作者自述今年已把大部分平面设计工作迁到 Claude Design，其余用 GIMP 和 Shottr，较长时间没有打开 Canva。这是单一作者的使用体验，不是第三方实测数据。
-
-**「为什么现在」** 现在值得关注的是 Canva 把自研图像模型 Craft、设计编辑模型 Brush 与正式可用的 MCP 串成产品链路，但 Craft 在 DesignArena 从第 4 滑到第 12，说明这次更新更像补齐入口而非建立模型优势。
-
-**标签**: `#模型发布`, `#成本优化`, `#能力边界`, `#协议标准`
-
----
-
-<a id="item-ai-apps-4"></a>
-### [Meshy 桌面端生成可动 3D 模型](https://thenextweb.com/news/meshy-agent-desktop-app-3d-printing-moving-parts) ⭐️ 5.0/10
-
-Meshy 已在 Mac 上以开放测试（open beta）形式发布桌面应用，其内置 AI agent 接收一句简短描述后，在 Blender 中编写代码生成带齿轮、关节等活动部件的 3D 模型，并把打印任务准备到用户本机的 slicer 中，形成「一句话 → 可动模型 → 切片待打」的完整流程。报道给出的示例是鹈鹕骑车这类带活动结构的玩具模型。该报道是摘要式新闻，未披露应用版本号、生成耗时、订阅或 API 价格、打印成功率，也没有失败案例或可复现的生成记录；「活动部件」这一能力目前只有厂商侧的描述，没有第三方实测佐证。
-
-rss · The Next Web · 11月30日 17:43
-
-**「上手路径」** 入口是 Meshy 的 Mac 桌面应用（开放测试版），不是网页端，需要 macOS 环境。用户输入一句描述后交给 agent，由它在 Blender 里写代码搭出齿轮与关节结构，再调用本机已安装的切片软件完成打印准备。报道没有说明是否需要在机器上预装 Blender、agent 与 slicer 之间如何传递参数，也没有说明是否兼容 Cura、PrusaSlicer、Bambu Studio 等具体切片器，这些要在装好后自行确认。
-
-**「为什么现在看」** 新增的是「活动部件 + 自动切片准备」这一环，而不是又生成一个静态网格模型；但支撑它值得关注的信息目前只有一条媒体摘要，缺耗时、成本和成功率数据，实际可用性需要自己跑一遍才算数。
-
-**标签**: `#工具实测`, `#工作流`, `#能力边界`, `#Agent框架`
+**标签**: `#成本优化`, `#工作流`, `#Agent框架`, `#协议标准`, `#能力边界`
 
 ---
 
 ## 科技新闻
 
 <a id="item-tech-news-1"></a>
-### [CIRG 发布对 Anthropic 格密码研究结果的初步评估](https://cirg.org/statements/1/?dedupe) ⭐️ 8.0/10
+### [C++ 需要迎头赶上：工具链与依赖管理落后](https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast) ⭐️ 8.0/10
 
-CIRG 发布了针对 Anthropic 格密码研究结果的初步评估，面向后量子密码标准化和部署社区，将其严重性描述为低于早期传言，而非已确认的范式转变。评估引发了对后量子密码方案多样性和 NIST 标准化优先级的讨论；给定材料没有披露该研究的具体算法、参数或受影响系统，因此影响范围仍不明确。
+这篇文章主张 C++ 需要在工具链、依赖管理和标准化方面迎头赶上，并把异步 I/O 等基础能力的统一列为需要推进的方向；它是一篇观点文章，不是新版本、新工具或可验证性能结果的发布。Hacker News 的讨论用实践经历补充了论点：一位开发者称，在金融公司五年的 C++ 工作中，深层依赖 abseil 的 C++ 版本检测与 std::string\_view 不兼容会导致段错误，原本 20 分钟的任务被 CMake 拖成数小时，只能链接二进制库时还要再花时间适配。另一条评论把问题扩展到 C，认为 C 同样缺少通用包管理器和像样的标准库，并主张应标准化 API 和行为而非库。
 
-hackernews · nwcs · 11月30日 22:55 · [社区讨论](https://news.ycombinator.com/item?id=50707834)
+hackernews · simonask · 12月1日 08:18 · [社区讨论](https://news.ycombinator.com/item?id=50712143)
 
-**「背景」** CIRG（Cryptography Incident Review Group）是 2026 年 11 月 28—29 日上线的新组织，自称由密码学家组成，目标是审查并协助应对密码分析进展；它表示独立于包括 Anthropic 在内的前沿实验室，且尚未宣布任何具体的密码事件。Anthropic 的发现涉及结构化与非结构化两类格，而格问题的困难性是后量子公钥密码的主要安全基础之一，因此这次评估直接牵涉后量子密码方案的设计多样性。
+**「背景：作者身份与转向 Rust 的经历」** 这篇文章的分量部分来自作者身份：Vinnie Falco 是 The C++ Alliance 总裁，长期参与 C++ 库与 Boost 库评审等生态内工作，因此他的批评来自圈内而非旁观者。他自述多年回避 Rust、本希望新项目 Runvil 用 C++ 编写，但受标准提案、写书与 Boost 评审等事务挤压的时间表迫使他改用 Rust——这一亲身转向构成了他论证 C++ 工具链落后的具体依据。
 
-**「影响」** 对后量子密码部署者而言，最直接的影响在标准化路线：评论中提出的“优先标准化更多样化的公钥密码系统”若被 NIST 采纳，会增加可选方案，但在新标准落地前，TLS 等协议的后量子选项仍然有限。
+**「实际影响」** 对使用 C++ 的团队而言，最直接的成本出现在依赖链而非语言语法：评论中的案例显示，深层依赖的 C++ 版本检测与 std::string\_view 兼容性问题可让构建失败，把短任务拖成数小时；若上游只提供二进制库，适配时间还会增加。团队在选型时需要验证第三方库与所用标准、编译器的兼容性，并为无法源码构建的依赖预留集成成本。
 
-**「社区讨论」** 有评论者认为结果没有最初传闻那么可怕，但也有人质疑为何需要动员 21 位密码学家并成立事件响应小组；另有评论强调 TLS 的后量子选项不足，主张 NIST 优先标准化基于不同设计的更多公钥密码系统。这些是社区观点，评估本身的具体技术结论未在给定材料中展开。
+**「社区讨论」** 评论区的分歧集中在“换语言还是修生态”：有资深 C++ 开发者悲观地认为 C++ 正走向边缘化，理由包括 AI 让新写 Rust、重写旧 C++ 和利用 C++ 代码都更容易；另一派则指出 C 也有相同的包管理与标准库缺口，并主张标准化 API 和行为比标准化库更可行。多位评论者用实际项目经历印证，依赖管理是主要摩擦点，而不是单纯的语言特性问题。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://cirg.org/statements/1/">Initial Assessment of Anthropic ’s Findings on Lattice ... — CIRG</a></li>
-<li><a href="https://www.zerohedge.com/ai/cryptographys-biggest-names-assemble-code-break-response-team-cryptic-anthropic-post-sparks">Cryptography &#x27;s Biggest Names Assemble Code-Break... | ZeroHedge</a></li>
-<li><a href="https://www.tradingview.com/news/cryptobriefing:9b554f4e0094b:0-anthropic-engineer-s-cryptography-review-group-rattles-crypto-nerves/">Anthropic engineer&#x27;s cryptography review... — TradingView News</a></li>
+<li><a href="https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast">C++ Needs to Catch Up , and Fast - by Vinnie</a></li>
+<li><a href="https://dzen.ru/a/aw6hksd-fTJLw4Oi">Глава C++ Alliance написал новый проект на Rust, и дело не... | Дзен</a></li>
 
 </ul>
 </details>
 
-**标签**: `#cryptography`, `#post-quantum cryptography`, `#lattice cryptography`, `#security`, `#NIST standards`
+**标签**: `#C++`, `#dependency management`, `#programming languages`, `#Rust`, `#software engineering`
 
 ---
 
 <a id="item-tech-news-2"></a>
-### [Roc 发布 0.1.0，历时八年开发](https://rtfeldman.com/roc-0.1.0) ⭐️ 8.0/10
+### [“银河级”准多项式量子格算法论文](https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf) ⭐️ 8.0/10
 
-Roc 发布了 0.1.0 版本，距项目开始开发已有八年。这是一门以函数式编程为核心的语言，社区反馈集中在编译速度、热重载带来的开发体验以及错误处理模型上。由于没有提供发布说明原文，0.1.0 的具体变更、支持平台和稳定性承诺尚不明确。
+一篇题为《Galactic quasi-polynomial quantum algorithms for integral and module lattices》的论文提出针对整数格和模格的准多项式量子算法；评论中链接的项目目录称，它是当天发布的四篇格相关论文之一，属于 Lean 4 形式化工作。帖中引述的说明明确把这些算法称为“galactic”：运行时间界只是渐近的，对 ML-KEM 和 ML-DSA 的参数集并不实用。现有材料没有给出量子比特数、门数或具体常数，因而无法评估其实际开销。
 
-hackernews · DrDeadCrash · 11月30日 12:15 · [社区讨论](https://news.ycombinator.com/item?id=50698834)
+hackernews · Skrillor · 11月30日 23:00 · [社区讨论](https://news.ycombinator.com/item?id=50707904)
 
-**「背景」** Roc 是一门强调速度、友好性和安全性的编程语言。项目方表示，经过八年开发，0.1.0 是 Roc 的第一个带编号的发布版本；在此之前，该项目一直没有发布过编号版本。
+**「背景」** 格密码的安全性依赖最短向量、最近向量等格问题即便在量子计算机上也难以求解这一假设，ML-KEM 和 ML-DSA 等后量子标准即建立在此类问题之上。这里的“galactic（银河级）”指算法只有渐进意义上的准多项式时间界，离适用于现实参数集还很远；相关报道同时指出，这批工作包含四篇格问题论文及 Lean 4 机器验证形式化，主论文长达 283 页。
 
-**「影响」** 已有开发者报告将 Roc 用于实际项目：有人基于它构建了全栈 Web 框架 Joy，另有剧本写作软件 Bliss Writer 的开发者称 Roc“考虑周全”，无需刻意调优就能获得较快的运行速度。对考虑采用的团队而言，这些是早期可用性的信号，但公开材料没有给出兼容性或生产环境支持承诺，仍需自行验证。
+**「对已部署系统暂无行动要求」** 对使用 ML-KEM 和 ML-DSA 的组织来说，眼下不需要迁移或调整参数：Cloudflare 明确表示这项研究纯属理论，不影响已部署密码系统的安全性，外部分析也指出该量子算法只在现实中无人使用的密钥规模上才占优。需要留意的只是长期安全边际的假设层面——此前被认为足够大的参数余量，如今有了一个渐进更快的理论攻击作为参照，而非现有参数集已被攻破。
 
-**「社区讨论」** 多名使用者称赞其编译速度、热重载和错误处理；一位评论者具体指出，Roc 的错误值是被传播错误的联合类型，因此可以只处理想处理的错误、其余向上游传递，而不像其他类型化语言那样必须处理全部错误或把它们映射成单一类型。也有评论者对语言早期阶段持保留态度，表示不确定能否用它编写 Web 服务器或 GUI 应用。
+**「社区讨论」** 有评论将这次产出与 2015 年 RNN 生成“几乎能编译”的 LaTeX 相比，感叹模型如今能给出 283 页、关于量子算法重要结果的新证明；另一条评论则抓住“galactic”限定，强调这些算法只有渐近界，不能用于 ML-KEM、ML-DSA 的参数集。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://rtfeldman.com/roc-0.1.0">Roc version 0.1.0, eight years in the making - rtfeldman.com</a></li>
-<li><a href="https://explorineer.com/en/trends/roc-version-0-1-0-eight-years-in-the-making--349205">Roc version 0.1.0, eight years in the making · Explorineer</a></li>
+<li><a href="https://quantumcomputingreport.com/anthropic-publishes-ai-discovered-quasi-polynomial-quantum-algorithm-for-structured-lattices/">Anthropic Publishes AI-Discovered Quasi-Polynomial Quantum ...</a></li>
+<li><a href="https://aiweekly.co/alerts/anthropics-quantum-lattice-attack-lands-but-at-galactic-scale">Anthropic&#x27;s quantum lattice attack lands, but at &#x27;galactic ...</a></li>
+<li><a href="https://paddo.dev/blog/it-was-lattices">It Was Lattices: What Anthropic&#x27;s ML-KEM and ML-DSA Papers ...</a></li>
+<li><a href="https://aiweekly.co/alerts/anthropics-quantum-lattice-attack-lands-but-at-galactic-scale">Anthropic&#x27;s quantum lattice attack lands, but at &#x27;galactic ...</a></li>
+<li><a href="https://blog.cloudflare.com/pq-is-still-safe/">Post-quantum cryptography is still safe | Cloudflare Blog</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Roc`, `#programming languages`, `#functional programming`, `#language release`, `#error handling`
+**标签**: `#quantum algorithms`, `#lattice cryptography`, `#Lean 4`, `#formal verification`, `#AI-assisted research`
 
 ---
 
 <a id="item-tech-news-3"></a>
-### [Linux 内核隐藏的 TCP 限流源于 cgroup 内存回收](https://www.cdn77.com/blog/debugging-nginx-linux-contribution) ⭐️ 8.0/10
+### [RSA 与椭圆曲线密码面临新的理论挑战](https://lwn.net/Articles/1110270/) ⭐️ 8.0/10
 
-这篇文章追查 Linux 内核中不易察觉的 TCP 限流，定位到 cgroup 内存回收与 socket 记账的交互：回收扫描约 2MB 页面后按释放比例判断内存压力，若释放不足约 40%，该 cgroup 内所有 socket 会被限流一秒。文章结合 nginx 的生产调试背景展开，社区讨论补充了 \`cgroup.memory=nosocket\` 启动参数等规避手段，并提醒该参数会让 socket 内存不再计入 cgroup 限额。由于缺少独立复现和内核版本信息，具体触发条件仍需按实际内核与 cgroup 配置验证。
+LWN 报道，近期数学进展动摇了非对称密码学所依赖的难题假设：整数分解被描述为比此前认为的更容易，浙江大学研究人员可能找到了在经典计算机上以亚指数时间求解离散对数的方法，另一项进展则可能暴露常见后量子格基加密的理论缺陷。报道明确表示，这些发现目前不对现有密码系统构成实际风险。但其结论是，长期安全不能只靠增大密钥长度来维持。
 
-hackernews · josefinaspidlen · 11月30日 13:15 · [社区讨论](https://news.ycombinator.com/item?id=50699391)
+rss · LWN.net · 12月1日 14:03
 
-**「背景：cgroup 与 TCP 内存压力」** 这项排查涉及 cgroup v2 的内存控制器：它按 cgroup 记录内存用量并执行回收，而 Linux 的 TCP 内存压力检查会参考套接字所属 cgroup 的回收结果。内核文档同时指出，内存页最终记到哪个 cgroup 并不总是确定，长期看可能落到余量更充足的组，因此判断限速来源要结合具体 cgroup 配置。
+**「背景：从整数分解到离散对数」** 非对称加密依赖一种数学上的不对称：持有私钥时问题容易求解，没有私钥时则应极其困难；RSA 依托大整数分解，椭圆曲线密码则依托离散对数问题。据 IACR 电子印本文库的记录，2026 年 10 月出现对指数时间假设（ETH）的反驳之后，Akshima 等人（2026）与 Kaarelson（2026）给出了素数域上椭圆曲线离散对数的 Las Vegas 次指数算法，但确定性的次指数离散对数算法仍属未解问题；浙江大学 Shuchang Liu 与 Bingsheng Zhang 的论文 2026/3020 于 2026 年 11 月 24 日公开，提出的正是这类确定性算法。
 
-**「对运维的实际影响」** 对把 nginx 等服务交给 systemd 或容器运行时托管在独立 memory cgroup 中的团队，这意味着节流会在整机仍有大量空闲内存时发生：只要内核在约 2MB 页面扫描中回收比例低于约 40%，该 cgroup 内所有 socket 就会被限流 1 秒，因此排查时不能只看宿主机 free 内存，而应检查各 cgroup 的 memory.stat 与内存压力指标并做复现压测。评论中提到的规避手段是启动参数 cgroup.memory=nosocket，让 socket 缓冲区内存不再计入 cgroup 限额；这一做法来自社区讨论而非文章结论，其代价是这部分内存随之脱离该 cgroup 的限制。
-
-**「社区讨论」** 有评论者认为，这类把网络概念落到 Linux 实现细节的调试文章很有价值；也有人质疑内存压力判定为何不参考机器空闲内存，并指出当前可用规避方式是启动参数 \`cgroup.memory=nosocket\`，代价是 socket 内存不再计入 cgroup 限额。另有评论提醒，cgroup 内存控制器还会把文件系统缓存和 tmpfs 计入用量，可能让限额在应用真正泄漏前就影响性能。
+**「影响」** 使用 RSA 或椭圆曲线密码的开发者目前无需根据这些结果采取迁移动作；但在规划长期密钥生命周期时，应把算法层面的替代方案纳入评估，而不只是增大密钥长度。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.kernel.org/doc/html/latest/admin-guide/cgroup-v2.html">Control Group v2 — The Linux Kernel documentation</a></li>
-<li><a href="https://daily.dev/posts/uncovering-hidden-tcp-throttling-in-the-linux-kernel-ppabkwjje">Uncovering Hidden TCP Throttling in the Linux Kernel</a></li>
-<li><a href="https://kernel-internals.org/mm/memcg/">Memory Cgroups - Linux Kernel Internals</a></li>
+<li><a href="https://eprint.iacr.org/2026/3020">A Deterministic Subexponential-time Algorithm for the ...</a></li>
+<li><a href="https://opencryptology.org/2026/3020">2026/3020: A Deterministic Subexponential-time Algorithm for ...</a></li>
+<li><a href="https://iacr.org/news/item/30694">IACR News item: 27 November 2026</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Linux kernel`, `#TCP`, `#cgroups`, `#network debugging`, `#nginx`
+**标签**: `#cryptography`, `#cryptanalysis`, `#RSA`, `#elliptic-curve cryptography`, `#integer factorization`
 
 ---
 
 <a id="item-tech-news-4"></a>
-### [阿斯麦与台积电拟将 EUV 光掩模扩至 6×12 英寸](https://cn.nikkei.com/industry/itelectric-appliance/64910-2026-11-30-11-13-41.html) ⭐️ 8.0/10
+### [Nscale 与腾讯、字节跳动签约 30 亿美元算力租约](https://www.ft.com/content/29cbb76b-4482-4515-913b-3f0fb090f20f) ⭐️ 8.0/10
 
-阿斯麦与台积电正推动将 EUV 光刻所用的光掩模从 6 英寸见方扩大至 6 英寸×12 英寸，这将是该规格 30 多年来的首次更新，目标用于 2 纳米之后的制程。双方计划在 2031 年前建成大型光掩模试制线，并在 2033 年前实现新型曝光设备的实用化。按尺寸简单推算，曝光工序的生产效率有望达到原来的 2 倍，但这是尚未实现的规划目标，距离量产应用仍有数年时间。
+据《金融时报》报道，英国算力租赁商 Nscale 与腾讯、字节跳动签署了未公开条款的租约，容量至少 30MW，金融时报估算其价值约 30 亿美元。腾讯在其印尼站点获得 6000 张 Nvidia GB300，占该站点初始 24MW 容量的一半，计划于 2027 年初交付；字节跳动则是 Nscale 冰岛和挪威站点的客户。美国 11 月 19 日生效的新规要求向中国客户出租芯片算力的交易申请许可证，这批租约已进入审查范围。上述金额为媒体估算，租约本身的具体条款并未公开。
 
-telegram · zaihuapd · 11月30日 06:42
+telegram · zaihuapd · 12月1日 09:18
 
-**「背景：High-NA EUV 视场缩小催生大尺寸掩模」** 背景在于下一代高数值孔径（High-NA）EUV 将单次曝光视场缩小至 26×33 毫米，约为现行 0.33-NA 全视场的一半，芯片图形因此需要靠拼接曝光完成。据 VLSI Research 报道，ASML 与台积电已于 2026 年 9 月 7 日、即 SPIE BACUS 会议前发起 12 英寸光掩模倡议，目的正是以更大掩模恢复视场尺寸。
+**「背景」** Nscale 是一家有 Nvidia 投资背景的英国 AI 基础设施公司，它与腾讯、字节跳动之间的这批算力租约此前并未公开。美国 11 月 19 日生效的出口管制新规把向中国客户出租芯片算力纳入许可证要求，使这类跨境算力租赁进入合规审查。
 
-**「影响」** 对掩模版制造商和设备供应商而言，6×12 英寸规格意味着现有面向 6 英寸见方掩模的制造、检测与搬运工具需要重新配套，相关投入要赶在 2031 年前试制线之前到位。对台积电等晶圆厂，曝光效率按尺寸推算翻倍的收益则要等到 2033 年前新曝光设备实用化后才能兑现，过渡期内 6 英寸规格仍是量产基础。
+**「影响」** 对这些租约而言，交付能否落地取决于美国出口许可证的审批：腾讯印尼站点的 6000 张 GB300 按计划要到 2027 年初才交付，而审批结果可能推迟或阻止该批容量投用。对 Nscale 及其他算力出租方来说，向中国客户提供 GPU 容量的业务需先申请许可，这已成为签约前必须计入的合规步骤。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.vlsi.kr/en/high-na-euv-12-inch-photomask-mask-field-stitching-en/">High-NA EUV 12 - Inch Photomask : Field and Stitching Bottleneck</a></li>
-<li><a href="https://www.neoteo.com/en/intel-reports-more-than-1-million-high-na-wafers-but-stitching-remains-the-hurdle-2">Intel’s High-NA wafer milestone explained | NeoTeo</a></li>
-<li><a href="https://www.vlsi.kr/en/high-na-euv-12-inch-photomask-mask-field-stitching-en/">High - NA EUV 12-Inch Photomask: Field and Stitching Bottleneck</a></li>
-<li><a href="https://www.tomshardware.com/tech-industry/semiconductors/intel-surpasses-one-million-high-na-euv-wafers-processed-outpaces-the-rest-of-the-industry-combined-company-also-trailblazing-giant-6-12-photomasks-to-speed-production-and-lower-costs1">Intel surpasses one million High - NA EUV wafers... | Tom&#x27;s Hardware</a></li>
+<li><a href="https://aiweekly.co/alerts/nscale-has-3b-in-china-compute-deals-with-bytedance-tencent">Nscale Has ~$3B in China Compute Deals With ByteDance ...</a></li>
+<li><a href="https://www.hindustantimes.com/world-news/nvidia-backed-nscale-struck-secret-usd-3-billion-deals-with-chinese-companies-tencent-bytedance-report-101796108931377.html">Nvidia-backed Nscale struck secret $3 billion deals with ...</a></li>
 
 </ul>
 </details>
 
-**标签**: `#EUV lithography`, `#semiconductors`, `#ASML`, `#TSMC`, `#photomask`
+**标签**: `#AI infrastructure`, `#GPU compute leasing`, `#export controls`, `#Nvidia GB300`, `#Tencent/ByteDance`
 
 ---
 
 <a id="item-tech-news-5"></a>
-### [Nvdriver：洁净室开源 Rust Nvidia 内核驱动](https://github.com/QuixiAI/nvdriver) ⭐️ 7.0/10
+### [英伟达公布太空计算平台，与 SpaceX 共设计 Kyber Galaxy](https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex) ⭐️ 8.0/10
 
-GitHub 上的 Nvdriver 项目是一个洁净室（clean-room）、开源的 Rust Linux 内核驱动，面向 Nvidia GPU。现有材料没有说明它支持哪些 GPU 型号、实现了哪些功能、性能如何，或是否已达到生产可用程度。该项目在 Hacker News 上引发讨论并受到关注，但讨论本身不能验证其成熟度。
+英伟达宣布推出面向太空数据中心的计算平台，核心是与 SpaceX 共同设计的 Kyber Galaxy 系统，基于 Vera Rubin NVL72，体积为地面版本的三分之一。英伟达称，该系统计划由 SpaceX 的太阳能卫星送入近地轨道，用于处理卫星观测数据，并承接地面发起的 AI 推理任务。目前披露的信息仅限于上述方案，未给出算力、功耗、发射时间或部署数量，因此这仍是厂商公布的计划，而非已经部署的能力。
 
-hackernews · rreyes1979 · 11月30日 12:24 · [社区讨论](https://news.ycombinator.com/item?id=50698903)
+telegram · zaihuapd · 12月1日 13:46
 
-**「背景」** Nvdriver 的目标不是另起一套接口，而是以 clean-room 方式用 no\_std Rust 重建 NVIDIA 580.178.04 的 Linux 内核驱动（nvidia\_rs.ko），并声称要与未修改的 libcuda.so.580.178.04、nvidia-smi、PyTorch/cuDNN/NCCL 等用户态栈以及 nvidia-uvm.ko 等配套模块保持行为、寄存器和 ABI 一致。项目还列出 43 块 GPU 的测试矩阵、VFIO 测试路径和 GSP-RM 钩子，但这些属于项目自述，实际成熟度尚待验证。
+**「背景」** Vera Rubin NVL72 是英伟达的机架级 AI 计算系统，由 72 块 Rubin GPU 和 32 块 Vera CPU 组成。此次的 Kyber Galaxy 将这套地面机架压缩到约三分之一体积的太空适用机箱中，目标是在轨道上提供不受地面供电和散热条件限制的推理容量，并在 GTC DC 活动上亮相。
 
-**「影响」** 对于关注 Nvidia GPU 开源驱动的 Linux 开发者，这个项目目前更像一个待评估的代码库；在缺少受支持硬件列表、功能覆盖和构建说明的情况下，无法判断它能否实际替代 Nvidia 的官方开源内核模块。
-
-**「社区讨论」** 评论中，有曾参与 GPU 驱动开发的用户质疑洁净室方式能否复现大量未公开的底层控制设置；也有用户直接询问该项目与 Nvidia 的 open-gpu-kernel-modules 有何区别。另有用户以多卡 GV100 的使用限制为例表达兴趣，并有人认为大模型适合这类可度量的一致性攻坚任务。
+**「影响」** 如果该平台按计划部署，卫星运营商可以把部分观测数据的处理放在轨道侧完成，地面 AI 开发者则可能获得在轨推理入口；但英伟达尚未披露接口、算力规格或时间表，相关方现阶段无法评估兼容性和接入成本。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://github.com/QuixiAI/nvdriver/tree/master">GitHub - QuixiAI/nvdriver</a></li>
-<li><a href="https://explainx.ai/blog/quixiai-nvdriver-clean-room-rust-nvidia-linux-kernel-driver-2026">Nvdriver: QuixiAI&#x27;s Clean-Room Rust Nvidia Linux GPU Driver ...</a></li>
+<li><a href="https://www.techpowerup.com/355366/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex">NVIDIA Launches Vera Rubin NVL 72 Space Computing Platform in...</a></li>
+<li><a href="https://finance.yahoo.com/technology/article/nvidia-debuts-space-based-ai-server-for-orbital-data-centers-at-gtc-dc-event-100000888.html">Nvidia debuts space -based AI server for orbital data centers at GTC...</a></li>
+<li><a href="https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html">Nvidia Kyber Galaxy space AI system to launch with SpaceX</a></li>
 
 </ul>
 </details>
 
-**标签**: `#NVIDIA`, `#Rust`, `#Linux kernel`, `#open-source drivers`, `#GPU drivers`
+**标签**: `#NVIDIA`, `#SpaceX`, `#space computing`, `#Vera Rubin`, `#data centers`
 
 ---
 
 <a id="item-tech-news-6"></a>
-### [Dario Amodei 发文讨论前沿 AI 发展节奏](https://darioamodei.com/post/we-must-pace-the-frontier-part-2) ⭐️ 7.0/10
+### [假冒 Meta Ads Manager 应用通过 App Store 审核并登上苹果广告位](https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/) ⭐️ 7.0/10
 
-Dario Amodei 于 2026 年 11 月 30 日在个人网站发表《We Must Pace the Frontier, Part 2》，围绕前沿 AI 开发是否应主动放慢、以及实验室在竞争压力下能否维持这种节奏展开讨论。所给条目没有文章正文，因此目前只能确认这是一篇政策与行业评论，而非新模型、新工具或已生效的行业承诺；具体主张和适用对象无法核实。Hacker News 上的讨论随即集中在竞争是否会迫使实验室继续加速，以及非头部公司是否会接受任何形式的“定速”。
+一篇报告称，多款冒充 Meta Ads Manager 的应用通过了苹果 App Store 的审核，其中两款还曾作为苹果应用商店的顶部广告出现。报道把问题指向应用审核和广告审核两个环节，但现有公开信息不足以独立确认这些应用的数量、上架时长或当前状态。对通过 App Store 搜索广告寻找 Meta 广告管理工具的 iPhone 用户和广告主来说，仿冒应用仍可能借助官方名称和广告位获得信任。
 
-hackernews · denysvitali · 11月30日 13:35 · [社区讨论](https://news.ycombinator.com/item?id=50699609)
+hackernews · itshusseinsaleh · 12月1日 13:36 · [社区讨论](https://news.ycombinator.com/item?id=50714812)
 
-**「背景：此前的「放慢前沿」主张」** 这篇《We Must Pace the Frontier, Part 2》是 Dario Amodei 同名文章的续篇。LessWrong 上的转载页面显示，他在前一篇中主张「必须放慢提升 AI 模型能力的速度」，并称进展仍会显得很快，关键是要善用由此争取到的时间。据《卫报》报道，这位 Anthropic 首席执行官在 9 月公开呼吁为 AI 发展减速，警告若放任不管，AI「可能超出我们理解和控制它的能力」；第二篇即在这一立场上继续展开。
+**「背景」** 冒充 Meta 广告工具的应用并非首次出现：2025 年 7 月已有报道称，假冒 Meta Business 的应用在 App Store 上架，并通过 Meta 与 Google 广告位推广，用于窃取商家主页和信用卡信息（tool-2-3）；2025 年 9 月，Sublime Security 又记录了经 Apple TestFlight 分发、用于钓鱼 Meta 广告账户凭证的假 Meta Ads Manager 应用（tool-2-2）。与上述主要通过测试分发渠道或广告投放触达受害者的案例相比，此次涉事应用据称是走完了 App Store 正式审核流程。
 
-**「社区讨论」** 评论中的主要分歧是其他实验室是否有动机跟随头部公司放缓：tensor 认为非 Anthropic/OpenAI 的实验室不会同意，并希望美国以外的实验室继续加速；kylecazar 则称过去“暂停/定速”宣布后很快又出现新模型，显示竞争使自愿放缓难以可信。CoolestBeans 质疑究竟是谁在设定前沿节奏，losvedir 对生存风险叙事表示怀疑，nickandbro 则担心若相关说法成立，自训模型的小型 AI 创业公司会受重创。
+**「影响」** 广告主和开发者若要从 App Store 获取 Meta 广告管理工具，应核对开发者主体、应用描述和登录方式，而不能只依赖搜索广告位或应用名称来判断真伪。
+
+**「社区讨论」** 评论者把这起事件放进更广泛的恶意广告问题中：有人指出 Google 的类似问题已持续近二十年，并称自己因此改用 Firefox 加 uBlock Origin；也有人报告每周收到大量来自苹果、与 Meta 账户相关的 TestFlight 邮件，且难以屏蔽。另有评论者引述报道称，这些应用会在自己的浏览器中打开 facebook.com 登录页以读取会话 Cookie，并质疑这是否与苹果限制第三方浏览器引擎的规则相矛盾。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.theguardian.com/technology/2026/sep/12/we-must-slow-the-pace-ceo-of-anthropic-calls-for-an-ai-slowdown">‘ We must slow the pace ’: CEO of Anthropic calls for an AI slowdown</a></li>
-<li><a href="https://www.greaterwrong.com/posts/iWPDPWAPCGiSMiFA2/we-must-pace-the-frontier">We Must Pace The Frontier - LessWrong 2 .0 viewer</a></li>
+<li><a href="https://sublime.security/blog/fake-meta-ads-manager-in-app-store-and-testflight-used-to-phish-meta-ad-accounts/">Fake Meta Ads Manager in App Store and TestFlight used to ...</a></li>
+<li><a href="https://www.linkedin.com/pulse/fake-meta-business-apps-live-app-store-ones-stopping-teelucksingh-fnlpe">These Fake Meta Business Apps Are Live on the App Store ...</a></li>
 
 </ul>
 </details>
 
-**标签**: `#AI policy`, `#frontier AI`, `#Anthropic`, `#AI safety`, `#industry competition`
+**标签**: `#App Store review`, `#malicious apps`, `#ad fraud`, `#iPhone security`, `#platform moderation`
 
 ---
 
 <a id="item-tech-news-7"></a>
-### [微步在线永久下架 CyberStrikeAI](https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html) ⭐️ 7.0/10
+### [CIRG 评估 Anthropic 格密码发现：理论攻击无现实影响](https://cirg.org/statements/1/) ⭐️ 7.0/10
 
-微步在线（ThreatBook）已永久下架其开源 AI 渗透测试平台 CyberStrikeAI，相关项目也从 GitHub 等开源社区移除。该公司今年 9 月底刚完成对该平台的收购，称下架原因是威胁行为者滥用该工具实施自动化攻击，并警告用户不要轻信外部分支版本的安全性与可靠性。下架前，项目在 GitHub 上有超过 1300 个分支和 7400 个星标，目前仍有独立分支可以访问。Infrawatch 报告称，CyberStrikeAI 占其追踪的 AI 攻击框架检测量的 19.7%，仅次于 ARTEX 的 51.4%；Shadowserver 基金会统计，截至 11 月 29 日全球暴露的 AI 攻击框架实例为 3805 个，低于 11 月 23 日的 4262 个。
+CIRG 对 Anthropic 的格密码研究结果发布初步评估，认为其中一项量子密码分析发现具有理论意义，但不构成对当前后量子密码系统的实际破解。讨论中的攻击针对部分后量子方案在假设的更大参数版本上的表现，且目前不存在可用于密码学的量子计算机，主流格密码系统也未被经典方法攻破。因此，对使用 ML-KEM、ML-DSA 等现有 PQC 方案的部署而言，该评估的结论是暂无直接的实际影响。
 
-telegram · zaihuapd · 11月30日 13:44
+hackernews · nwcs · 11月30日 22:55 · [社区讨论](https://news.ycombinator.com/item?id=50707834)
 
-**「背景」** CyberStrikeAI 并非首个因滥用而被撤下的开源 AI 攻击框架。Horizon 11 月 27 日的日报曾报道，另一款开源 AI 工具 Artex 被用于包括针对美国情报机构在内的攻击，开发者随后将其从 GitHub 删除；在 Infrawatch 的统计中，Artex 也是检测占比高于 CyberStrikeAI 的主要框架。微步在线的新闻稿称，CyberStrikeAI 于 2025 年底发布，公网扫描数据显示全球有数千个实例在用。
+**「背景：结构化格与 NIST 后量子标准」** ML-KEM 与 ML-DSA 是 NIST 推荐的两种后量子密码标准，其安全性建立在结构化（模块）格的困难假设之上；随着业界为防范未来量子计算机而启动迁移，这些底层假设也开始接受更严格的审视。据 CASRAI 报道，Anthropic 于 2026 年 11 月 30 日发布了四篇由 AI 推导的格密码论文及 Lean 4 形式化证明，而 The Hacker News 等媒体的解读均指出，现行 ML-KEM 与 ML-DSA 标准在该结果面前仍然安全。
 
-**「影响」** 对依赖该平台的开发者和安全团队而言，官方仓库与更新渠道已消失，继续使用只能依赖第三方分支，无法获得微步在线的安全背书；选用这些分支前需要自行审查代码来源和更新状态。
+**「影响」** 对正在评估或部署 ML-KEM、ML-DSA 的组织而言，这项结果不构成现有系统的即时破解证据：相关密码学家仍确认这两项标准安全，且该攻击所需量子计算机远超当前能力。因此短期内无需按紧急漏洞更换算法，但应跟踪结构化格的参数分析与后续修订，因为受影响的是相关安全假设，而非已部署参数被实际攻破。
+
+**「社区讨论」** 评论者 BoppreH 将其形容为量子计算机上的“银河算法”：针对的是假设中参数远大于现部署版本的 ML-KEM、ML-DSA 等方案，并指出目前没有密码学相关量子计算机、还有未受影响的 PQC 算法可用。另一位评论者 thomascountz 则强调，没有任何 NIST 安全目标即便在理论上被攻破，真正被削弱的是结构化格抵抗渐近量子捷径的假设——攻击复杂度从指数级变为准多项式级。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.forbes.com/sites/the-wiretap/2026/11/25/us-government-under-ai-cyberattack">2026-11-27 — 中情局等美国情报机构遭 AI 辅助攻击，涉开源工具 Artex</a></li>
-<li><a href="https://threatbook.io/press-releases/threatbook-discontinues-cyberstrikeai-open-source-version">ThreatBook Discontinues CyberStrikeAI (Open Source Version)</a></li>
+<li><a href="https://casrai.org/news/anthropic-post-quantum-lattice-cryptography-research-nist-standards-2026">Anthropic Lattice Cryptography &amp; NIST PQC Safety — CASRAI</a></li>
+<li><a href="https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html">Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but ...</a></li>
+<li><a href="https://www.politico.com/news/2026/11/30/anthropic-post-quantum-encryption-01185734">Anthropic sends ‘warning shot’ of cracks in advanced ...</a></li>
+<li><a href="https://casrai.org/news/anthropic-post-quantum-lattice-cryptography-research-nist-standards-2026">Anthropic Lattice Cryptography &amp; NIST PQC Safety — CASRAI</a></li>
+<li><a href="https://www.nature.com/articles/d41586-026-03913-3">Anthropic releases quantum code-breaking algorithm — but the ...</a></li>
+<li><a href="https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html">Anthropic finds vulnerable cryptography standards, but pose ...</a></li>
 
 </ul>
 </details>
 
-**标签**: `#open-source`, `#AI security`, `#cybersecurity`, `#threat intelligence`, `#GitHub`
+**标签**: `#post-quantum cryptography`, `#lattice cryptography`, `#quantum computing`, `#cryptanalysis`, `#ML-KEM`
 
 ---
 
 <a id="item-tech-news-8"></a>
-### [Anthropic 限制新前沿模型 14 天内用于后续研发，推迟下一代预训练](https://darioamodei.com/post/we-must-pace-the-frontier-part-2) ⭐️ 7.0/10
+### [USB2Shell：插入特制 USB 设备即可获取 Linux root](https://usb2shell.com/) ⭐️ 7.0/10
 
-据一则转述达里奥·阿莫迪博客文章的 Telegram 消息，Anthropic 将对新前沿模型设置“限速”：每训练出推进前沿的模型后，头 14 天内不会把它用于开发后续模型的研究，以限制递归自我改进。公司还把下一代模型的预训练从 11 月推迟到 1 月，至少延后六周，用于加强安全防护；阿莫迪称这不是因为发生了安全事件，而是主动提高标准，若到 1 月进展不理想还会继续推迟。该消息同时称 Anthropic 推迟了一款前沿模型的全面内部部署，并近期暂停新前沿模型的公开发布；但二手摘要未给出模型名称、具体防护措施或原始论证。
+一个名为 USB2Shell 的项目公开了针对 Linux 的本地提权攻击：把特制 USB 设备插入目标机器，即可利用 SCSI/USB 驱动路径取得 root 权限。它不同于只模拟键鼠的“橡皮鸭”攻击，可在系统锁屏或无人登录时生效，但仍要求攻击者短暂物理接触目标。评论称相关修复已进入 Linux 7.2.8，运行 7.2.15 等较新维护内核的系统应已包含补丁；该补丁信息来自社区讨论，尚待独立确认。
 
-telegram · zaihuapd · 11月30日 15:15
+hackernews · matanyall · 11月30日 21:26 · [社区讨论](https://news.ycombinator.com/item?id=50706614)
 
-**「背景」** 递归自我改进指 AI 在提升自身能力后，再用这些能力继续增强自己，是 AI 安全讨论中一个具体的风险场景。Anthropic 对前沿模型设置的 14 天隔离期，就是要在新模型与后续模型研发之间加入一段缓冲，降低这一自我强化循环的速度。
+**「背景：为何插入 U 盘就能进入内核驱动」** 传统上，模拟键盘鼠标的 USB「橡皮鸭」攻击必须依赖目标机器上已有登录会话才能敲入命令；而 USB 存储设备一旦接入，内核就会自动枚举并扫描它，在无人登录乃至锁屏状态下直接进入 SCSI 驱动代码路径。据披露页面说明，usb2shell 走的正是这条无需任何用户会话的路径，问题出在 SCSI 核心的 scsi\_cdl\_enable\(\) 中的栈越界（CVE-2026-98232）。
 
-**「对开发者的直接影响」** 对依赖 Anthropic 模型的企业与开发者来说，短期内拿不到新的前沿模型：公司不仅把下一代模型预训练从 11 月推到 1 月，还暂停了新前沿模型的公开发布，并推迟了一款前沿模型的全面内部部署。阿莫迪明确表示，若到 1 月安全进展仍不理想会继续推迟，因此外部团队不宜把 1 月当作确定的上线时间。据 madrobot 报道，Anthropic 还把 100 多名员工转往安全相关工作，这可能进一步拉长相关工作的排期。
+**「影响与处置」** 该缺陷影响 Linux 6.5 及之后的内核（CVE-2026-98232），触发点在 SCSI 核心，设备接入后内核自动扫描时即可触达。运行暴露 USB 端口机器的管理员应把内核升级到 6.6.158、6.12.112、6.18.54、7.2.8 或 7.3，否则插入特制 USB 存储设备就可能取得 root。
+
+**「社区讨论」** jcul 认为不应把它当成普通橡皮鸭攻击，因为它利用的是 SCSI 驱动，并可在约一两分钟内较隐蔽地获取 root；rpdillon 则指出，频繁更新的维护型发行版用户很可能已通过 7.2.8 获得修复。negura 补充说，QubesOS 把 USB 设备挂载到一次性非特权虚拟机，可把此类 USB 内核漏洞的影响限制在该虚拟机内。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2">Dario Amodei — We Must Pace the Frontier , Part 2</a></li>
-<li><a href="https://madrobot.blog/2026/11/30/anthropic-delays-next-model-amodei-pace-frontier/">Anthropic delays training its next AI model six weeks for safety</a></li>
+<li><a href="https://usb2shell.com/">usb2shell: Root on Linux from a USB Plug-In (CVE-2026-98232)</a></li>
+<li><a href="https://usb2shell.com/">usb 2 shell : Root on Linux from a USB Plug-In ( CVE -2026-98232)</a></li>
 
 </ul>
 </details>
 
-**标签**: `#AI safety`, `#Anthropic`, `#frontier models`, `#recursive self-improvement`, `#model training policy`
+**标签**: `#linux-kernel`, `#security`, `#usb`, `#privilege-escalation`, `#exploit`
 
 ---
 
 <a id="item-tech-news-9"></a>
-### [中国管制部分先进腿式机器人出口](https://www.news.cn/fortune/20261130/b5e6ada4ad54476bb917581e872cefb8/c.html) ⭐️ 7.0/10
+### [Hetzner 推出欧盟区模型推理 API](https://www.hetzner.com/ai/inference-api/) ⭐️ 7.0/10
 
-中国商务部 11 月 30 日宣布，以维护国家安全为由，对部分先进腿式机器人及相关零部件和软件实施出口管制。新规限制可用于侦察、排爆等军事用途的产品，以及具有军民两用特性的产品。按照新规，出口商向海外销售这类产品前需要申请许可证。
+Hetzner 推出了推理 API，为希望使用欧盟境内托管模型推理的团队提供了一个新选项，并以简单定价和缓存支持作为卖点。由于源内容缺失，具体模型、价格、速率限制和可用区域尚未在材料中说明，现阶段只能确认产品已发布。
 
-telegram · zaihuapd · 11月30日 15:45
+hackernews · PaoloBarbolini · 12月1日 08:51 · [社区讨论](https://news.ycombinator.com/item?id=50712416)
 
-**「背景」** 腿式机器人是以四足或双足行走、可搭载摄像头与传感器进入复杂地形的移动平台，因此同一类产品既能用于巡检、救援等民用场景，也可能被用于侦察、排爆等军事任务。出口管制中的“许可证”制度正是针对这种军民两用属性：出口商在对海外销售受限物项前须先向主管部门申请许可，获批后方可出货。
+**「背景」** Hetzner 是总部位于德国的云与托管服务商，其推理 API 采用 OpenAI 兼容接口提供开放权重模型，并在官网页面上强调透明定价与零数据留存（属厂商自述）。由于接口兼容 OpenAI，已有基于 OpenAI SDK 的代码通常只需更换 base URL 即可接入，不必重写调用层。第三方介绍还提到，该 API 在测试阶段曾以免费额度提供 Qwen 系列模型，评论区也有人怀念测试期的 Qwen 模型，说明正式上线后的模型清单与测试期并不一致。
 
-**「企业影响」** 涉及相关产品的出口企业需在海外销售前取得许可证，并按后续公布的受控物项范围和许可条件进行合规判断；目前公开信息尚未给出具体清单、许可标准或生效时间。
+**「实验状态与按量计费的实际约束」** 对打算接入的开发者来说，Hetzner 文档将该 Inference API 标注为实验状态，目前只提供一组用于验证平台、收集反馈的模型，因此不宜直接当作生产环境中唯一的推理依赖。计费为按实际用量付费，团队需要按自己的缓存命中与非缓存输入比例来估算真实成本，而不能只看标价。
 
-**标签**: `#legged robots`, `#export controls`, `#robotics policy`, `#dual-use technology`, `#supply chain`
+**「社区讨论」** 多位评论者欢迎这一欧盟本土选项，认为 Hetzner 的长期信誉使其相较 OpenRouter 上部分供应商更可靠，并期待补充 DeepSeek、Kimi 等模型；也有人质疑价格并不便宜、缺少 DeepSeek-4.1 Flash 1017，并对比了另一家欧洲服务商 Entrim。另有评论肯定缓存与非缓存价格分列更透明，认为这能避免低价服务商通过取消缓存压低标价，也有人怀念测试期的 Qwen 模型。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://www.hetzner.com/ai/inference-api/">AI Inference API hosted in the EU</a></li>
+<li><a href="https://dev.to/shaam_ai/hetzner-free-ai-inference-api-how-to-use-europes-newest-zero-cost-llm-endpoint-in-2026-3p8">Hetzner Free AI Inference API : How to Use Europe &#x27;s Newest...</a></li>
+<li><a href="https://docs.hetzner.com/general/company-and-policy/experiments/inference/">Inference API - Hetzner Docs</a></li>
+<li><a href="https://docs.hetzner.com/ai/inference-api/billing">Billing for Hetzner Inference API - Hetzner Docs</a></li>
+
+</ul>
+</details>
+
+**标签**: `#inference API`, `#Hetzner`, `#EU cloud`, `#LLM infrastructure`, `#cloud pricing`
 
 ---
 
 <a id="item-tech-news-10"></a>
-### [苹果签约多家新闻机构，Siri AI 可引用报道回答时事](https://www.macrumors.com/2026/11/30/news-deals-to-improve-siri-ai/) ⭐️ 7.0/10
+### [Squashfs 维护者抱怨 AI 补丁与评审](https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html) ⭐️ 7.0/10
 
-据 MacRumors 报道，苹果于 11 月 30 日宣布与美联社、BBC、CNN、《卫报》等新闻机构达成商业协议，Siri AI 将可参考这些机构的过往报道和突发新闻来回答时事问题，并在答案中附上原文链接。合作方还包括澳大利亚广播公司、韩国《朝鲜日报》和加拿大《环球邮报》。苹果表示，随着 Siri AI 向更多用户开放，计划增加合作媒体，包括地区性新闻机构。目前披露的信息未涉及协议金额、具体上线时间或 Siri AI 的开放范围。
+LKML 上出现一份题为“Squashfs: Fix a lot of AI issues and AI style issues”的补丁讨论串，把 AI 生成补丁和 AI 评审给 Squashfs 维护带来的摩擦公开化。讨论中，Squashfs 维护者表示自己几乎因持续收到的“霸凌式”反馈而退出维护，但称不会让对方得逞；社区评论则把这描述为 AI 按表面规则修改、却不了解项目未成文知识，导致错误修复被反复“纠正”的循环。该讨论针对的是邮件列表中的具体审查冲突，而非已合并的内核变更或可量化的性能结果。
 
-telegram · zaihuapd · 11月30日 16:15
+hackernews · gpi · 12月1日 12:13 · [社区讨论](https://news.ycombinator.com/item?id=50713966)
 
-**「背景」** 让 AI 助手回答时事问题，关键在于需要持续更新、可引用的新闻内容，而这类内容受版权保护，通常须通过商业授权取得。此次报道给出的是具体的合作媒体名单和使用方式，即引用其报道并附上原文链接，但未提及协议金额、期限或分成安排。
+**「背景：Squashfs 与这轮 AI 相关补丁」** Squashfs 是 Linux 内核中的只读压缩文件系统，长期由原作者 Phillip Lougher 维护。据 Phoronix 报道，他正在推进一个补丁系列，用于清理大量由 AI 生成内容带来的缺陷与代码风格问题，规模为 23 个补丁。据 daily.dev 的摘要，另一位内核子系统维护者 Andrew Morton 用 Claude 审查了这组补丁并把结果发到 LKML，其中确实指出一个真实缺陷：第 08/23 号补丁在启用 pr\_debug 时会破坏 squashfs\_lookup\(\)，因为它使用了 inode 而非 dir；对应的 LKML 邮件（tool-2-3）显示这是该系列 v3 版本的往来回复。
 
-**「对用户与出版商的直接影响」** 用户在 Siri AI 中询问时事时，得到的回答将引用上述机构的报道并附上原文链接，可据此核对原始来源。不过该能力随 Siri AI 的分阶段推送逐步开放，首批名单之外的媒体（尤其是区域性新闻机构）暂时不会出现在引用中，苹果仅表示后续会扩大合作范围；协议的具体条款与财务安排均未披露。
+**「影响」** 对内核子系统维护者而言，这类 AI 生成补丁会增加逐条核对上下文和驳回错误修改的负担；评论中提出的具体做法是把改动拆成更小的补丁串，以便审查者定位问题并减少一次性涌入大量改动带来的冲突。
+
+**「社区讨论」** 评论者对维护者多有同情，有人认为连续数周收到 AI 生成的长篇意见虽不一定构成霸凌，但已属邻近行为，对志愿者尤其难以承受。另一种意见把冲突部分归因于补丁组织方式，认为若拆成一系列小补丁，审查者就不必一次性面对大量不同问题。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.macrumors.com/2026/11/30/news-deals-to-improve-siri-ai/">Apple Announces News Publisher Deals to Improve Siri AI Answers</a></li>
-<li><a href="https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/">Apple partnerships expand access to news content in Siri AI ... - Apple</a></li>
+<li><a href="https://www.phoronix.com/news/SquashFS-AI-Patches">SquashFS Seeing A Lot Of Patch Activity To Deal With AI ...</a></li>
+<li><a href="https://daily.dev/posts/squashfs-fix-a-lot-of-ai-issues-and-ai-style-issues-ryu72xvuw">Squashfs: Fix a lot of AI issues and AI style issues - daily.dev</a></li>
+<li><a href="https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html">Re: [PATCH v3 00/23] Squashfs: fix a lot of AI issues and AI ...</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Apple`, `#Siri`, `#AI assistants`, `#news licensing`, `#media partnerships`
+**标签**: `#open source`, `#AI-generated code`, `#Linux kernel`, `#maintainer burden`, `#code review`
 
 ---
 
 <a id="item-tech-news-11"></a>
-### [Anthropic 格密码论文称新算法不构成实际威胁](https://cirg.org/statements/1/) ⭐️ 7.0/10
+### [博客观点：写论文不再是有力的能力信号](https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/) ⭐️ 7.0/10
 
-Anthropic 发布了四篇格密码理论论文，其中一篇提出一种量子算法，理论上能以更快的渐近速度求解 ML-KEM 和 ML-DSA 所依赖的部分数学问题。该优势仅在密钥长度远超实际部署规模时成立；在现实密钥长度下，它仍比现有方法慢得多，Anthropic 也表示未能将其扩展为实际攻击，并仍认为这两项标准属于最强的公钥算法之列。Anthropic 称，这些结果降低了它对结构化格的长期信心、提高了对非结构化格的信心，相关发现使用了未发布的 Claude 模型。草稿此前已交给外部密码学家和美国政府审阅，Anthropic 认为其对当今安全系统没有实际的、现实世界的影响。
+这篇博客文章提出，随着大语言模型能够低成本生成结构完整、行文通顺的论文和设计文档，“写出一篇论文”已不再可靠地反映作者是否真正理解所写内容。其出发点是这类文本的产出成本大幅下降，因此审稿人、招聘方和同行需要转向其他方式评估能力。原文属于观察性评论，未提供量化数据；文章下方的讨论则补充了学术审稿和工程晋升评估中的具体经验。
 
-telegram · zaihuapd · 11月30日 23:32
+hackernews · zdw · 11月30日 21:27 · [社区讨论](https://news.ycombinator.com/item?id=50706635)
 
-**「背景」** ML-KEM 和 ML-DSA 是后量子密码标准，其安全性建立在格问题之上。CIRG 对这批论文的解读指出，Anthropic 所述的渐近加速只在每个结构化分量的次数 n 增大时成立；而 ML-KEM 和 ML-DSA 提升安全等级靠增加分量数量 k，并把 n 固定在 256，因此这一渐近结果不能直接外推到现实参数。
+**「背景」** 这里所说的“信号”，指的是论文或设计文档长期被当作作者能力与投入的代理指标：过去要写出条理清晰、论证完整的文本，通常需要大量阅读、推理和反复修改。大语言模型能以极低成本生成通顺、结构完整的同类文本，文本完成度与作者实际理解之间的关联随之变弱，这正是该评论认为写作不再构成可靠信号的前提。
 
-**「影响」** 对正在向后量子密码迁移的组织，Anthropic 的建议是继续采用 ML-KEM、ML-DSA 等标准，使用混合方案并部署可快速切换的系统，而不是因这批理论结果暂停迁移。因此当前的实际工作重点仍是密码敏捷性和迁移计划，而非立即更换算法。
+**「影响」** 对论文作者和招聘方而言，可操作的应对是把评估重心从成文文本转向可验证的过程证据：评审者需要追问数据、复现步骤和论证链条，面试或晋升评估则应要求候选人当面解释设计文档中的取舍。社区中一位有约十年审稿经验、今年担任两个顶级 CS 会议程序委员的评审者称，在其阅读的约 30 篇投稿中，拼写和语法错误几乎消失，但大量投稿变得“基本不可理解”；一位产业界人士也表示，设计文档如今“只需极少努力”即可生成，且“在细究下很快崩塌”。这些是个人观察，并非系统性测量，但指向同一个兼容性隐忧：若评审流程仍以文笔流畅度作为能力代理，LLM 生成的低理解度文稿会更容易通过初筛。
+
+**「社区讨论」** 一位自称审稿约十年的评论者说，他今年为两个顶级 CS 会议审阅约 30 篇投稿时发现拼写和语法错误几乎绝迹，但相当一部分投稿变得难以理解（eslaught）。有工程师呼应称，清晰、有数据支撑的设计文档过去是迈向高级工程师的标志，如今任何人都能生成、且经不起追问，他因此改为观察作者在讨论中能否解释文档内容（crjohns648）；也有博士生认为门槛只是被整体抬高，学界应以更高质量的论文而非更多同质论文回应（jeremyscanvic）。
+
+**标签**: `#LLMs`, `#academic publishing`, `#hiring and evaluation`, `#AI and society`, `#signal degradation`
+
+---
+
+<a id="item-tech-news-12"></a>
+### [Cloudflare Clairic System One 抽取模型开放权重](https://blog.cloudflare.com/open-clairic/) ⭐️ 7.0/10
+
+Cloudflare 已将其 Clairic System One 抽取模型以开放权重形式发布，主要面向需要在本地或自托管环境中构建文档抽取流程的开发者。现有材料只确认了发布形态和用途，尚未说明模型规模、许可证、权重下载方式或基准测试细节。社区讨论显示，早期 Clairic 预览版在基础测试中曾明显落后于 Scaledown，而此次重测后两者都只有很少错误，不过评论者称 flash 与 full 版本分别贵 2 倍和 5 倍。
+
+hackernews · reddmachine · 12月1日 03:08 · [社区讨论](https://news.ycombinator.com/item?id=50710269)
+
+**「背景：Clairic 的预览版本」** Cloudflare 在 2026 年 10 月 19 日的博文中首次推出 Clairic，把它定位为「System One」类抽取模型，声称能从非结构化输入中抽取、计算、估算和预测数据。Workers AI 的模型文档当时把 Clairic 标注为预览（preview）状态，并说明它的输出是强类型，且附带置信度分数和概率。
+
+**「影响」** 开发者现在可以在 Workers AI 上直接调用 @cf/cloudflare/clairic 与 @cf/cloudflare/clairic-flash，其 API schema 与预览端点保持一致，因此此前基于预览接口写好的抽取流水线无需改代码即可切换到正式模型。同时，开放权重允许把模型放进本地或自托管环境，使文档抽取不必每次调用都依赖托管 API；不过有社区用户报告，其精度已与 Scaledown 接近，但 flash 与 full 版本的价格约为对方的 2 倍和 5 倍，选型时仍需按调用量核算成本。
+
+**「社区讨论」** 有评论者认为，抽取模型值得像决策模型一样推广，不必把所有任务都交给 agentic LLM 调用；也有人追问官方所称的预测能力基于什么数据、如何训练。另有实际测试者表示，Clairic 早期预览版明显不如 Scaledown，但重测后两者错误都很少，同时对 flash/full 的成本以及 Scaledown 的 ZDR 文档说明不一致表示疑虑。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://cirg.org/statements/1/">Initial Assessment of Anthropic ’s Findings on Lattice Cryptography</a></li>
+<li><a href="https://blog.cloudflare.com/clairic-extraction-model/">Introducing Clairic, a new System One class of extraction ...</a></li>
+<li><a href="https://developers.cloudflare.com/workers-ai/models/clairic/">clairic - Cloudflare AI docs</a></li>
+<li><a href="https://blog.cloudflare.com/open-clairic/">An updated Clairic and Clairic -flash are now... | Cloudflare Blog</a></li>
 
 </ul>
 </details>
 
-**标签**: `#post-quantum cryptography`, `#lattice cryptography`, `#quantum algorithms`, `#AI for science`, `#cryptography standards`
+**标签**: `#open-weight models`, `#information extraction`, `#Cloudflare`, `#LLM`, `#document AI`
+
+---
+
+<a id="item-tech-news-13"></a>
+### [Linux 5.15 与 5.10 系列发布最终稳定版并结束支持](https://lwn.net/Articles/1110634/) ⭐️ 7.0/10
+
+Greg Kroah-Hartman 宣布发布 Linux 5.15.227 和 5.10.276，这是 5.15.x 与 5.10.x 系列的最后一个稳定版本；两个系列现已结束生命周期，用户被建议迁移到更新的内核系列。公告给出的未修复 CVE 数量为：5.15.227 有 2264 个，5.10.276 有 2366 个，并称这一数字只会随时间继续上升。
+
+rss · LWN.net · 12月1日 13:25
+
+**「背景」** Linux 内核的稳定分支会在主线版本之后继续接收经过筛选的修复，长期支持（LTS）分支的维护周期通常更长；5.15 和 5.10 都属于这类持续回补修复的系列。此次 5.15.227 和 5.10.276 作为各自系列最后一个点发布，意味着此后不再有新的稳定版回补，用户只能升级到仍在维护的内核系列。
+
+**「影响」** 继续使用这两个系列的系统将不再获得稳定版更新和配套安全修复，管理员应把迁移到仍受支持的内核系列列入计划。
+
+**标签**: `#Linux kernel`, `#end-of-life`, `#security`, `#stable releases`, `#open source maintenance`
 
 ---
 
